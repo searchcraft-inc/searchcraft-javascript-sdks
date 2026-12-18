@@ -15,7 +15,7 @@ import { formatNumberWithCommas, html, safeUrl } from '@utils';
  * ```
  *
  * @vue-import
- * ```jsx
+ * ```js
  * import { SearchcraftResultsInfo } from "@searchcraft/vue-sdk";
  * ```
  *
@@ -44,7 +44,7 @@ import { formatNumberWithCommas, html, safeUrl } from '@utils';
  * ```
  *
  * @vue-example
- * ```jsx
+ * ```vue
  * <SearchcraftResultsInfo
  *   :template={(info, { html }) => html`
  *     ${info.range[0]}-${info.range[1]} of ${info.count} results in ${info.responseTime}ms

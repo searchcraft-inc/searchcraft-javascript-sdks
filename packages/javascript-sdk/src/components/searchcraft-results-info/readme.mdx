@@ -13,7 +13,7 @@ import { SearchcraftResultsInfo } from "@searchcraft/react-sdk";
 ```
 </TabItem>
 <TabItem label="Vue">
-```jsx
+```js
 import { SearchcraftResultsInfo } from "@searchcraft/vue-sdk";
 ```
 </TabItem>
@@ -48,7 +48,7 @@ resultsInfo.template = (info, { html }) => html`
 ```
 </TabItem>
 <TabItem label="Vue">
-```jsx
+```vue
 <SearchcraftResultsInfo
   :template={(info, { html }) => html`
     ${info.range[0]}-${info.range[1]} of ${info.count} results in ${info.responseTime}ms

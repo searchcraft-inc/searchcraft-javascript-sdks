@@ -11,7 +11,7 @@ import { Component, Prop, State, h } from '@stencil/core';
  * ```
  *
  * @vue-import
- * ```jsx
+ * ```js
  * import { SearchcraftSearchResultsPerPage } from "@searchcraft/vue-sdk";
  * ```
  *
@@ -27,7 +27,7 @@ import { Component, Prop, State, h } from '@stencil/core';
  * ```
  *
  * @vue-example
- * ```jsx
+ * ```vue
  * <SearchcraftSearchResultsPerPage increment="20" />
  * ```
  */

@@ -33,7 +33,7 @@ import { marked } from 'marked';
  * ```
  *
  * @vue-example
- * ```jsx
+ * ```vue
  * <SearchcraftResultsSummary />
  * ```
  */

@@ -22,7 +22,7 @@ import DOMPurify from 'dompurify';
  * ```
  *
  * @vue-import
- * ```jsx
+ * ```js
  * import { SearchcraftPopoverForm } from "@searchcraft/vue-sdk";
  * ```
  *
@@ -55,7 +55,7 @@ import DOMPurify from 'dompurify';
  * ```
  *
  * @vue-example
- * ```jsx
+ * ```vue
  * <SearchcraftPopoverForm type="inline" :popoverResultMappings="[]"" />
  * ```
  *
