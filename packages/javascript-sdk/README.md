@@ -97,6 +97,7 @@ pastDate.setFullYear(today.getFullYear() - 10);
 export const filterPanelItems = [
   {
     type: 'mostRecentToggle',
+    fieldName: 'date_published',
     label: 'Most Recent',
     options: {
       subLabel: 'Show the most recently published articles first.',

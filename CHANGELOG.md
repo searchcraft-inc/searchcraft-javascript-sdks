@@ -1,6 +1,6 @@
 ## Unreleased
 
-- Documentation: Fixed the React README example, which imported `SearchInputForm`, `FilterPanel` and `BaseSearchResults` in place of the exported `SearchcraftInputForm`, `SearchcraftFilterPanel` and `SearchcraftSearchResults`, and the Vue README filter example, which used `field` in place of `fieldName`. Vue examples in the component docs are now fenced as `vue`, and their import lines as `js`.
+- Documentation: Fixed the React README example, which imported `SearchInputForm`, `FilterPanel` and `BaseSearchResults` in place of the exported `SearchcraftInputForm`, `SearchcraftFilterPanel` and `SearchcraftSearchResults`, and the Vue README filter example, which used `field` in place of `fieldName`. The `mostRecentToggle` items in the JavaScript, React and Vue README filter examples now set `fieldName`, the field the toggle sorts by. Vue examples in the component docs are now fenced as `vue`, and their import lines as `js`.
 
 ## 0.16.0 - 2026-11-07
 
