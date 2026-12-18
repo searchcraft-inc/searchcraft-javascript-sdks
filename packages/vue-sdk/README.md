@@ -134,7 +134,7 @@ export const filterPanelItems = [
   },
   {
     type: 'dateRange',
-    field: 'date_published',
+    fieldName: 'date_published',
     label: 'Filter by Year',
     options: {
       minDate: pastDate,
@@ -144,7 +144,7 @@ export const filterPanelItems = [
   },
   {
     type: 'facets',
-    field: 'section',
+    fieldName: 'section',
     label: 'Filter by Section',
     options: {
       showSublevel: false,

@@ -12,7 +12,7 @@ import classNames from 'classnames';
  * ```
  *
  * @vue-import
- * ```jsx
+ * ```js
  * import { SearchcraftPagination } from "@searchcraft/vue-sdk";
  * ```
  *
@@ -27,7 +27,7 @@ import classNames from 'classnames';
  * ```
  *
  * @vue-example
- * ```jsx
+ * ```vue
  * <SearchcraftPagination />
  * ```
  */

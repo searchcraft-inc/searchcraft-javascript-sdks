@@ -10,7 +10,7 @@ import styles from '../../themes/hologram.css?raw';
  * ```
  *
  * @vue-import
- * ```jsx
+ * ```js
  * import { SearchcraftTheme } from "@searchcraft/vue-sdk";
  * ```
  *
@@ -25,7 +25,7 @@ import styles from '../../themes/hologram.css?raw';
  * ```
  *
  * @vue-example
- * ```jsx
+ * ```vue
  * <SearchcraftTheme />
  * ```
  */

@@ -22,7 +22,7 @@ import type { SearchcraftState } from '@store';
  * ```
  *
  * @vue-import
- * ```jsx
+ * ```js
  * import { SearchcraftSearchResults } from "@searchcraft/vue-sdk";
  * ```
  *
@@ -51,7 +51,7 @@ import type { SearchcraftState } from '@store';
  * ```
  *
  * @vue-example
- * ```jsx
+ * ```vue
  * <SearchcraftSearchResults
  *   :template={(item, index, { html }) => html`
  *     <h2>${item.title}</h2>

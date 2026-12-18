@@ -148,7 +148,7 @@ export namespace Components {
      * @react-import ```jsx
      * import { SearchcraftFilterPanel } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftFilterPanel } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -165,7 +165,7 @@ export namespace Components {
      * @react-example ```jsx
      * <SearchcraftFilterPanel items={[]} />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftFilterPanel :items="[]" />
      * ```
      */
@@ -196,7 +196,7 @@ export namespace Components {
      * @react-import ```jsx
      * import { SearchcraftInputForm } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftInputForm } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -205,7 +205,7 @@ export namespace Components {
      * @react-example ```jsx
      * <SearchcraftInputForm autoSearch />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftInputForm autoSearch />
      * ```
      */
@@ -274,7 +274,7 @@ export namespace Components {
      * @react-import ```jsx
      * import { SearchcraftPagination } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftPagination } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -283,7 +283,7 @@ export namespace Components {
      * @react-example ```jsx
      * <SearchcraftPagination />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftPagination />
      * ```
      */
@@ -313,7 +313,7 @@ export namespace Components {
      * @react-import ```jsx
      * import { SearchcraftPopoverButton } from "@searchcraft/react-sdk";
      * ````
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftPopoverButton } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -338,7 +338,7 @@ export namespace Components {
      *   Open popover
      * </SearchcraftPopoverButton>
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftPopoverButton
      *   :template={({ isPopoverVisible }, { html }) => html`
      *     <span>Click me</span>
@@ -394,7 +394,7 @@ export namespace Components {
      * @react-import ```jsx
      * import { SearchcraftPopoverForm } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftPopoverForm } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -417,7 +417,7 @@ export namespace Components {
      * @react-example ```jsx
      * <SearchcraftPopoverForm type="inline" popoverResultMappings={[]} />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftPopoverForm type="inline" :popoverResultMappings="[]"" />
      * ```
      */
@@ -539,7 +539,7 @@ export namespace Components {
      * @react-import ```jsx
      * import { SearchcraftResultsInfo } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftResultsInfo } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -560,7 +560,7 @@ export namespace Components {
      *   `}
      * />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftResultsInfo
      *   :template={(info, { html }) => html`
      *     ${info.range[0]}-${info.range[1]} of ${info.count} results in ${info.responseTime}ms
@@ -595,7 +595,7 @@ export namespace Components {
      * @react-example ```jsx
      * <SearchcraftResultsSummary />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftResultsSummary />
      * ```
      */
@@ -633,7 +633,7 @@ export namespace Components {
      * @react-import ```jsx
      * import { SearchcraftSearchResults } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftSearchResults } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -654,7 +654,7 @@ export namespace Components {
      *   `}
      * />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftSearchResults
      *   :template={(item, index, { html }) => html`
      *     <h2>${item.title}</h2>
@@ -681,7 +681,7 @@ export namespace Components {
      * @react-import ```jsx
      * import { SearchcraftSearchResultsPerPage } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftSearchResultsPerPage } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -691,7 +691,7 @@ export namespace Components {
      * @react-example ```jsx
      * <SearchcraftSearchResultsPerPage increment={20} />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftSearchResultsPerPage increment="20" />
      * ```
      */
@@ -789,7 +789,7 @@ export namespace Components {
      * @react-import ```jsx
      * import { SearchcraftSummaryBox } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftSummaryBox } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -798,7 +798,7 @@ export namespace Components {
      * @react-example ```jsx
      * <SearchcraftSummaryBox />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftSummaryBox />
      * ```
      */
@@ -813,7 +813,7 @@ export namespace Components {
      * @react-import ```jsx
      * import { SearchcraftTheme } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftTheme } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -822,7 +822,7 @@ export namespace Components {
      * @react-example ```jsx
      * <SearchcraftTheme />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftTheme />
      * ```
      */
@@ -967,7 +967,7 @@ declare global {
      * @react-import ```jsx
      * import { SearchcraftFilterPanel } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftFilterPanel } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -984,7 +984,7 @@ declare global {
      * @react-example ```jsx
      * <SearchcraftFilterPanel items={[]} />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftFilterPanel :items="[]" />
      * ```
      */
@@ -1005,7 +1005,7 @@ declare global {
      * @react-import ```jsx
      * import { SearchcraftInputForm } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftInputForm } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -1014,7 +1014,7 @@ declare global {
      * @react-example ```jsx
      * <SearchcraftInputForm autoSearch />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftInputForm autoSearch />
      * ```
      */
@@ -1058,7 +1058,7 @@ declare global {
      * @react-import ```jsx
      * import { SearchcraftPagination } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftPagination } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -1067,7 +1067,7 @@ declare global {
      * @react-example ```jsx
      * <SearchcraftPagination />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftPagination />
      * ```
      */
@@ -1082,7 +1082,7 @@ declare global {
      * @react-import ```jsx
      * import { SearchcraftPopoverButton } from "@searchcraft/react-sdk";
      * ````
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftPopoverButton } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -1107,7 +1107,7 @@ declare global {
      *   Open popover
      * </SearchcraftPopoverButton>
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftPopoverButton
      *   :template={({ isPopoverVisible }, { html }) => html`
      *     <span>Click me</span>
@@ -1137,7 +1137,7 @@ declare global {
      * @react-import ```jsx
      * import { SearchcraftPopoverForm } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftPopoverForm } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -1160,7 +1160,7 @@ declare global {
      * @react-example ```jsx
      * <SearchcraftPopoverForm type="inline" popoverResultMappings={[]} />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftPopoverForm type="inline" :popoverResultMappings="[]"" />
      * ```
      */
@@ -1197,7 +1197,7 @@ declare global {
      * @react-import ```jsx
      * import { SearchcraftResultsInfo } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftResultsInfo } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -1218,7 +1218,7 @@ declare global {
      *   `}
      * />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftResultsInfo
      *   :template={(info, { html }) => html`
      *     ${info.range[0]}-${info.range[1]} of ${info.count} results in ${info.responseTime}ms
@@ -1249,7 +1249,7 @@ declare global {
      * @react-example ```jsx
      * <SearchcraftResultsSummary />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftResultsSummary />
      * ```
      */
@@ -1273,7 +1273,7 @@ declare global {
      * @react-import ```jsx
      * import { SearchcraftSearchResults } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftSearchResults } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -1294,7 +1294,7 @@ declare global {
      *   `}
      * />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftSearchResults
      *   :template={(item, index, { html }) => html`
      *     <h2>${item.title}</h2>
@@ -1313,7 +1313,7 @@ declare global {
      * @react-import ```jsx
      * import { SearchcraftSearchResultsPerPage } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftSearchResultsPerPage } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -1323,7 +1323,7 @@ declare global {
      * @react-example ```jsx
      * <SearchcraftSearchResultsPerPage increment={20} />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftSearchResultsPerPage increment="20" />
      * ```
      */
@@ -1392,7 +1392,7 @@ declare global {
      * @react-import ```jsx
      * import { SearchcraftSummaryBox } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftSummaryBox } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -1401,7 +1401,7 @@ declare global {
      * @react-example ```jsx
      * <SearchcraftSummaryBox />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftSummaryBox />
      * ```
      */
@@ -1416,7 +1416,7 @@ declare global {
      * @react-import ```jsx
      * import { SearchcraftTheme } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftTheme } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -1425,7 +1425,7 @@ declare global {
      * @react-example ```jsx
      * <SearchcraftTheme />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftTheme />
      * ```
      */
@@ -1619,7 +1619,7 @@ declare namespace LocalJSX {
      * @react-import ```jsx
      * import { SearchcraftFilterPanel } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftFilterPanel } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -1636,7 +1636,7 @@ declare namespace LocalJSX {
      * @react-example ```jsx
      * <SearchcraftFilterPanel items={[]} />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftFilterPanel :items="[]" />
      * ```
      */
@@ -1667,7 +1667,7 @@ declare namespace LocalJSX {
      * @react-import ```jsx
      * import { SearchcraftInputForm } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftInputForm } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -1676,7 +1676,7 @@ declare namespace LocalJSX {
      * @react-example ```jsx
      * <SearchcraftInputForm autoSearch />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftInputForm autoSearch />
      * ```
      */
@@ -1757,7 +1757,7 @@ declare namespace LocalJSX {
      * @react-import ```jsx
      * import { SearchcraftPagination } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftPagination } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -1766,7 +1766,7 @@ declare namespace LocalJSX {
      * @react-example ```jsx
      * <SearchcraftPagination />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftPagination />
      * ```
      */
@@ -1796,7 +1796,7 @@ declare namespace LocalJSX {
      * @react-import ```jsx
      * import { SearchcraftPopoverButton } from "@searchcraft/react-sdk";
      * ````
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftPopoverButton } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -1821,7 +1821,7 @@ declare namespace LocalJSX {
      *   Open popover
      * </SearchcraftPopoverButton>
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftPopoverButton
      *   :template={({ isPopoverVisible }, { html }) => html`
      *     <span>Click me</span>
@@ -1877,7 +1877,7 @@ declare namespace LocalJSX {
      * @react-import ```jsx
      * import { SearchcraftPopoverForm } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftPopoverForm } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -1900,7 +1900,7 @@ declare namespace LocalJSX {
      * @react-example ```jsx
      * <SearchcraftPopoverForm type="inline" popoverResultMappings={[]} />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftPopoverForm type="inline" :popoverResultMappings="[]"" />
      * ```
      */
@@ -2022,7 +2022,7 @@ declare namespace LocalJSX {
      * @react-import ```jsx
      * import { SearchcraftResultsInfo } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftResultsInfo } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -2043,7 +2043,7 @@ declare namespace LocalJSX {
      *   `}
      * />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftResultsInfo
      *   :template={(info, { html }) => html`
      *     ${info.range[0]}-${info.range[1]} of ${info.count} results in ${info.responseTime}ms
@@ -2078,7 +2078,7 @@ declare namespace LocalJSX {
      * @react-example ```jsx
      * <SearchcraftResultsSummary />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftResultsSummary />
      * ```
      */
@@ -2116,7 +2116,7 @@ declare namespace LocalJSX {
      * @react-import ```jsx
      * import { SearchcraftSearchResults } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftSearchResults } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -2137,7 +2137,7 @@ declare namespace LocalJSX {
      *   `}
      * />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftSearchResults
      *   :template={(item, index, { html }) => html`
      *     <h2>${item.title}</h2>
@@ -2164,7 +2164,7 @@ declare namespace LocalJSX {
      * @react-import ```jsx
      * import { SearchcraftSearchResultsPerPage } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftSearchResultsPerPage } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -2174,7 +2174,7 @@ declare namespace LocalJSX {
      * @react-example ```jsx
      * <SearchcraftSearchResultsPerPage increment={20} />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftSearchResultsPerPage increment="20" />
      * ```
      */
@@ -2280,7 +2280,7 @@ declare namespace LocalJSX {
      * @react-import ```jsx
      * import { SearchcraftSummaryBox } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftSummaryBox } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -2289,7 +2289,7 @@ declare namespace LocalJSX {
      * @react-example ```jsx
      * <SearchcraftSummaryBox />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftSummaryBox />
      * ```
      */
@@ -2304,7 +2304,7 @@ declare namespace LocalJSX {
      * @react-import ```jsx
      * import { SearchcraftTheme } from "@searchcraft/react-sdk";
      * ```
-     * @vue-import ```jsx
+     * @vue-import ```js
      * import { SearchcraftTheme } from "@searchcraft/vue-sdk";
      * ```
      * @js-example ```html
@@ -2313,7 +2313,7 @@ declare namespace LocalJSX {
      * @react-example ```jsx
      * <SearchcraftTheme />
      * ```
-     * @vue-example ```jsx
+     * @vue-example ```vue
      * <SearchcraftTheme />
      * ```
      */
@@ -2425,7 +2425,7 @@ declare module "@stencil/core" {
              * @react-import ```jsx
              * import { SearchcraftFilterPanel } from "@searchcraft/react-sdk";
              * ```
-             * @vue-import ```jsx
+             * @vue-import ```js
              * import { SearchcraftFilterPanel } from "@searchcraft/vue-sdk";
              * ```
              * @js-example ```html
@@ -2442,7 +2442,7 @@ declare module "@stencil/core" {
              * @react-example ```jsx
              * <SearchcraftFilterPanel items={[]} />
              * ```
-             * @vue-example ```jsx
+             * @vue-example ```vue
              * <SearchcraftFilterPanel :items="[]" />
              * ```
              */
@@ -2453,7 +2453,7 @@ declare module "@stencil/core" {
              * @react-import ```jsx
              * import { SearchcraftInputForm } from "@searchcraft/react-sdk";
              * ```
-             * @vue-import ```jsx
+             * @vue-import ```js
              * import { SearchcraftInputForm } from "@searchcraft/vue-sdk";
              * ```
              * @js-example ```html
@@ -2462,7 +2462,7 @@ declare module "@stencil/core" {
              * @react-example ```jsx
              * <SearchcraftInputForm autoSearch />
              * ```
-             * @vue-example ```jsx
+             * @vue-example ```vue
              * <SearchcraftInputForm autoSearch />
              * ```
              */
@@ -2483,7 +2483,7 @@ declare module "@stencil/core" {
              * @react-import ```jsx
              * import { SearchcraftPagination } from "@searchcraft/react-sdk";
              * ```
-             * @vue-import ```jsx
+             * @vue-import ```js
              * import { SearchcraftPagination } from "@searchcraft/vue-sdk";
              * ```
              * @js-example ```html
@@ -2492,7 +2492,7 @@ declare module "@stencil/core" {
              * @react-example ```jsx
              * <SearchcraftPagination />
              * ```
-             * @vue-example ```jsx
+             * @vue-example ```vue
              * <SearchcraftPagination />
              * ```
              */
@@ -2502,7 +2502,7 @@ declare module "@stencil/core" {
              * @react-import ```jsx
              * import { SearchcraftPopoverButton } from "@searchcraft/react-sdk";
              * ````
-             * @vue-import ```jsx
+             * @vue-import ```js
              * import { SearchcraftPopoverButton } from "@searchcraft/vue-sdk";
              * ```
              * @js-example ```html
@@ -2527,7 +2527,7 @@ declare module "@stencil/core" {
              *   Open popover
              * </SearchcraftPopoverButton>
              * ```
-             * @vue-example ```jsx
+             * @vue-example ```vue
              * <SearchcraftPopoverButton
              *   :template={({ isPopoverVisible }, { html }) => html`
              *     <span>Click me</span>
@@ -2547,7 +2547,7 @@ declare module "@stencil/core" {
              * @react-import ```jsx
              * import { SearchcraftPopoverForm } from "@searchcraft/react-sdk";
              * ```
-             * @vue-import ```jsx
+             * @vue-import ```js
              * import { SearchcraftPopoverForm } from "@searchcraft/vue-sdk";
              * ```
              * @js-example ```html
@@ -2570,7 +2570,7 @@ declare module "@stencil/core" {
              * @react-example ```jsx
              * <SearchcraftPopoverForm type="inline" popoverResultMappings={[]} />
              * ```
-             * @vue-example ```jsx
+             * @vue-example ```vue
              * <SearchcraftPopoverForm type="inline" :popoverResultMappings="[]"" />
              * ```
              */
@@ -2592,7 +2592,7 @@ declare module "@stencil/core" {
              * @react-import ```jsx
              * import { SearchcraftResultsInfo } from "@searchcraft/react-sdk";
              * ```
-             * @vue-import ```jsx
+             * @vue-import ```js
              * import { SearchcraftResultsInfo } from "@searchcraft/vue-sdk";
              * ```
              * @js-example ```html
@@ -2613,7 +2613,7 @@ declare module "@stencil/core" {
              *   `}
              * />
              * ```
-             * @vue-example ```jsx
+             * @vue-example ```vue
              * <SearchcraftResultsInfo
              *   :template={(info, { html }) => html`
              *     ${info.range[0]}-${info.range[1]} of ${info.count} results in ${info.responseTime}ms
@@ -2639,7 +2639,7 @@ declare module "@stencil/core" {
              * @react-example ```jsx
              * <SearchcraftResultsSummary />
              * ```
-             * @vue-example ```jsx
+             * @vue-example ```vue
              * <SearchcraftResultsSummary />
              * ```
              */
@@ -2653,7 +2653,7 @@ declare module "@stencil/core" {
              * @react-import ```jsx
              * import { SearchcraftSearchResults } from "@searchcraft/react-sdk";
              * ```
-             * @vue-import ```jsx
+             * @vue-import ```js
              * import { SearchcraftSearchResults } from "@searchcraft/vue-sdk";
              * ```
              * @js-example ```html
@@ -2674,7 +2674,7 @@ declare module "@stencil/core" {
              *   `}
              * />
              * ```
-             * @vue-example ```jsx
+             * @vue-example ```vue
              * <SearchcraftSearchResults
              *   :template={(item, index, { html }) => html`
              *     <h2>${item.title}</h2>
@@ -2688,7 +2688,7 @@ declare module "@stencil/core" {
              * @react-import ```jsx
              * import { SearchcraftSearchResultsPerPage } from "@searchcraft/react-sdk";
              * ```
-             * @vue-import ```jsx
+             * @vue-import ```js
              * import { SearchcraftSearchResultsPerPage } from "@searchcraft/vue-sdk";
              * ```
              * @js-example ```html
@@ -2698,7 +2698,7 @@ declare module "@stencil/core" {
              * @react-example ```jsx
              * <SearchcraftSearchResultsPerPage increment={20} />
              * ```
-             * @vue-example ```jsx
+             * @vue-example ```vue
              * <SearchcraftSearchResultsPerPage increment="20" />
              * ```
              */
@@ -2730,7 +2730,7 @@ declare module "@stencil/core" {
              * @react-import ```jsx
              * import { SearchcraftSummaryBox } from "@searchcraft/react-sdk";
              * ```
-             * @vue-import ```jsx
+             * @vue-import ```js
              * import { SearchcraftSummaryBox } from "@searchcraft/vue-sdk";
              * ```
              * @js-example ```html
@@ -2739,7 +2739,7 @@ declare module "@stencil/core" {
              * @react-example ```jsx
              * <SearchcraftSummaryBox />
              * ```
-             * @vue-example ```jsx
+             * @vue-example ```vue
              * <SearchcraftSummaryBox />
              * ```
              */
@@ -2749,7 +2749,7 @@ declare module "@stencil/core" {
              * @react-import ```jsx
              * import { SearchcraftTheme } from "@searchcraft/react-sdk";
              * ```
-             * @vue-import ```jsx
+             * @vue-import ```js
              * import { SearchcraftTheme } from "@searchcraft/vue-sdk";
              * ```
              * @js-example ```html
@@ -2758,7 +2758,7 @@ declare module "@stencil/core" {
              * @react-example ```jsx
              * <SearchcraftTheme />
              * ```
-             * @vue-example ```jsx
+             * @vue-example ```vue
              * <SearchcraftTheme />
              * ```
              */

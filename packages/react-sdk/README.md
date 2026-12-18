@@ -62,7 +62,7 @@ Add components to your application:
 ```jsx
 
 import React from 'react';
-import { SearchInputForm, FilterPanel, BaseSearchResults } from '@searchcraft/react-sdk';
+import { SearchcraftInputForm, SearchcraftFilterPanel, SearchcraftSearchResults } from '@searchcraft/react-sdk';
 
 const filterPanelItems = [
   {
@@ -84,9 +84,9 @@ const filterPanelItems = [
 const App = () => {
   return (
     <>
-      <SearchInputForm />
-      <FilterPanel items={filterPanelItems} />
-      <BaseSearchResults />
+      <SearchcraftInputForm />
+      <SearchcraftFilterPanel items={filterPanelItems} />
+      <SearchcraftSearchResults />
     </>
   );
 };
