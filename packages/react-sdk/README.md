@@ -62,11 +62,12 @@ Add components to your application:
 ```jsx
 
 import React from 'react';
-import { SearchInputForm, FilterPanel, BaseSearchResults } from '@searchcraft/react-sdk';
+import { SearchcraftInputForm, SearchcraftFilterPanel, SearchcraftSearchResults } from '@searchcraft/react-sdk';
 
 const filterPanelItems = [
   {
     type: 'mostRecentToggle',
+    fieldName: 'date_published',
     label: 'Most Recent',
     options: {
       subLabel: 'Show the most recently published articles first.',
@@ -84,9 +85,9 @@ const filterPanelItems = [
 const App = () => {
   return (
     <>
-      <SearchInputForm />
-      <FilterPanel items={filterPanelItems} />
-      <BaseSearchResults />
+      <SearchcraftInputForm />
+      <SearchcraftFilterPanel items={filterPanelItems} />
+      <SearchcraftSearchResults />
     </>
   );
 };
@@ -109,6 +110,7 @@ pastDate.setFullYear(today.getFullYear() - 10);
 export const filterPanelItems = [
   {
     type: 'mostRecentToggle',
+    fieldName: 'date_published',
     label: 'Most Recent',
     options: {
       subLabel: 'Show the most recently published articles first.',

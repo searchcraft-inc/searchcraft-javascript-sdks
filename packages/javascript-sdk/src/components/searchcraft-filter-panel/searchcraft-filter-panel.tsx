@@ -19,7 +19,7 @@ import type {
  * ```
  *
  * @vue-import
- * ```jsx
+ * ```js
  * import { SearchcraftFilterPanel } from "@searchcraft/vue-sdk";
  * ```
  *
@@ -44,7 +44,7 @@ import type {
  * ```
  *
  * @vue-example
- * ```jsx
+ * ```vue
  * <SearchcraftFilterPanel :items="[]" />
  * ```
  */

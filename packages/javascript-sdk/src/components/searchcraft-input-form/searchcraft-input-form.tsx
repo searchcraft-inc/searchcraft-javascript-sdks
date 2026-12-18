@@ -23,7 +23,7 @@ import type { SearchcraftState } from '@store';
  * ```
  *
  * @vue-import
- * ```jsx
+ * ```js
  * import { SearchcraftInputForm } from "@searchcraft/vue-sdk";
  * ```
  *
@@ -38,7 +38,7 @@ import type { SearchcraftState } from '@store';
  * ```
  *
  * @vue-example
- * ```jsx
+ * ```vue
  * <SearchcraftInputForm autoSearch />
  * ```
  */

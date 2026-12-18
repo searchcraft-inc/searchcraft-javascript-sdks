@@ -15,7 +15,7 @@ import { html, safeUrl } from '@utils';
  * ````
  *
  * @vue-import
- * ```jsx
+ * ```js
  * import { SearchcraftPopoverButton } from "@searchcraft/vue-sdk";
  * ```
  *
@@ -48,7 +48,7 @@ import { html, safeUrl } from '@utils';
  * ```
  *
  * @vue-example
- * ```jsx
+ * ```vue
  * <SearchcraftPopoverButton
  *   :template={({ isPopoverVisible }, { html }) => html`
  *     <span>Click me</span>

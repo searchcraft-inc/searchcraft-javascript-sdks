@@ -22,7 +22,7 @@ import { marked } from 'marked';
  * ```
  *
  * @vue-import
- * ```jsx
+ * ```js
  * import { SearchcraftSummaryBox } from "@searchcraft/vue-sdk";
  * ```
  *
@@ -37,7 +37,7 @@ import { marked } from 'marked';
  * ```
  *
  * @vue-example
- * ```jsx
+ * ```vue
  * <SearchcraftSummaryBox />
  * ```
  */
